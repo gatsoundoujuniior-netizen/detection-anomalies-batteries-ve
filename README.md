@@ -2,6 +2,7 @@
 
 Un détecteur **non supervisé** des charges anormales (surchauffe, cellule qui décroche), construit sur **16 millions de mesures réelles** de 20 voitures électriques BAIC EU500 (2019-2021), puis **industrialisé** : suivi des expériences et registre des modèles avec MLflow, tests automatiques, intégration continue et image Docker.
 
+[![Tests](https://github.com/gatsoundoujuniior-netizen/detection-anomalies-batteries-ve/actions/workflows/tests.yml/badge.svg)](https://github.com/gatsoundoujuniior-netizen/detection-anomalies-batteries-ve/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
