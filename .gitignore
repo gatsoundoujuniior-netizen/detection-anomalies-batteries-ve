@@ -1,0 +1,21 @@
+# Données : jamais versionnées (voir README, « Reproduire »)
+data/
+
+# Suivi MLflow local
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Système / éditeur
+.DS_Store
+Thumbs.db
+.vscode/
